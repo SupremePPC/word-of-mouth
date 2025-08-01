@@ -1,0 +1,52 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="squiggles" x="0" y="0" width="200" height="200" patternUnits="userSpaceOnUse">
+      <!-- Memphis-style wavy lines -->
+      <path d="M10 50 Q 30 30, 50 50 T 90 50 T 130 50 T 170 50 T 210 50" 
+            stroke="currentColor" 
+            stroke-width="3" 
+            fill="none" 
+            opacity="0.08"/>
+      
+      <path d="M0 100 Q 20 80, 40 100 T 80 100 T 120 100 T 160 100 T 200 100" 
+            stroke="currentColor" 
+            stroke-width="2" 
+            fill="none" 
+            opacity="0.06"/>
+      
+      <path d="M20 150 Q 40 130, 60 150 T 100 150 T 140 150 T 180 150 T 220 150" 
+            stroke="currentColor" 
+            stroke-width="2.5" 
+            fill="none" 
+            opacity="0.07"/>
+      
+      <!-- Zig-zag pattern -->
+      <path d="M30 20 L40 10 L50 20 L60 10 L70 20 L80 10 L90 20 L100 10 L110 20 L120 10 L130 20 L140 10 L150 20 L160 10 L170 20" 
+            stroke="currentColor" 
+            stroke-width="2" 
+            fill="none" 
+            opacity="0.05"/>
+      
+      <!-- Spiral elements -->
+      <circle cx="160" cy="40" r="8" 
+              stroke="currentColor" 
+              stroke-width="2" 
+              fill="none" 
+              opacity="0.04"/>
+      
+      <circle cx="40" cy="180" r="6" 
+              stroke="currentColor" 
+              stroke-width="2" 
+              fill="none" 
+              opacity="0.04"/>
+              
+      <!-- Additional wavy bottom -->
+      <path d="M0 180 Q 25 160, 50 180 T 100 180 T 150 180 T 200 180" 
+            stroke="currentColor" 
+            stroke-width="3" 
+            fill="none" 
+            opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#squiggles)"/>
+</svg>
